@@ -1,0 +1,95 @@
+:root,
+[data-theme="light"] {
+  --ccs-bg: #faf8f5;
+  --ccs-bg-card: #ffffff;
+  --ccs-header-bg: #ffffff;
+  --ccs-sidebar-bg: #ffffff;
+  --ccs-text: #1f2937;
+  --ccs-text-muted: #6b7280;
+  --ccs-text-dim: #9ca3af;
+  --ccs-border: #e5e7eb;
+  --ccs-black: #0a0a0a;
+  --ccs-black-soft: #141414;
+  --ccs-gray: #262626;
+  --ccs-gray-light: #525252;
+  --ccs-white: #fafafa;
+  --ccs-white-dim: #a3a3a3;
+  --ccs-orange: #f97316;
+  --ccs-orange-hover: #ea580c;
+  --ccs-orange-light: #fed7aa;
+  --ccs-orange-glow: rgba(249, 115, 22, 0.25);
+}
+
+[data-theme="dark"] {
+  --ccs-bg: #0f0f0f;
+  --ccs-bg-card: #1a1a1a;
+  --ccs-header-bg: #141414;
+  --ccs-sidebar-bg: #141414;
+  --ccs-text: #fafafa;
+  --ccs-text-muted: #a3a3a3;
+  --ccs-text-dim: #737373;
+  --ccs-border: #262626;
+  --ccs-black: #0a0a0a;
+  --ccs-black-soft: #1a1a1a;
+  --ccs-gray: #404040;
+  --ccs-gray-light: #737373;
+  --ccs-white: #fafafa;
+  --ccs-white-dim: #a3a3a3;
+  --ccs-orange: #f97316;
+  --ccs-orange-hover: #ea580c;
+  --ccs-orange-light: #fed7aa;
+  --ccs-orange-glow: rgba(249, 115, 22, 0.25);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--ccs-bg);
+  background-image: radial-gradient(ellipse 100% 70% at 50% -20%, rgba(249, 115, 22, 0.09), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 100%, rgba(59, 130, 246, 0.05), transparent 50%),
+    radial-gradient(ellipse 50% 40% at 0% 100%, rgba(249, 115, 22, 0.04), transparent 45%);
+  background-attachment: fixed;
+  color: var(--ccs-text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+html[data-theme='dark'] body {
+  background-image: radial-gradient(ellipse 100% 70% at 50% -20%, rgba(249, 115, 22, 0.14), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 100%, rgba(59, 130, 246, 0.07), transparent 50%),
+    radial-gradient(ellipse 50% 40% at 0% 100%, rgba(249, 115, 22, 0.06), transparent 45%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+input,
+button,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
